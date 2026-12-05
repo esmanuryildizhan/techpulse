@@ -1,0 +1,1981 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-05T14:29:34.066Z",
+  "translator": {
+    "model": null,
+    "requests": 0,
+    "translatedItems": 0,
+    "pendingItems": 0,
+    "note": null
+  },
+  "editor": {
+    "model": "gemini-3.5-flash-lite",
+    "written": 44,
+    "failed": 6,
+    "pending": 310,
+    "inputTokens": 665392,
+    "outputTokens": 218588,
+    "note": "Bu çalışmanın Gemini istek sınırına (150) ulaşıldı; kalan kayıtlar sonraki çalışmada yazılacak."
+  },
+  "counts": {
+    "news": 577,
+    "models": 40,
+    "papers": 150,
+    "repos": 30,
+    "security": 120,
+    "releases": 122,
+    "cves": 150,
+    "datasets": 30,
+    "incidents": 13,
+    "games": 18,
+    "archive": 303
+  },
+  "extras": {
+    "requests": 12,
+    "written": 95,
+    "pending": 0,
+    "note": null
+  },
+  "sources": [
+    {
+      "id": "dotnet",
+      "name": ".NET Blog",
+      "kind": "official",
+      "homepage": "https://devblogs.microsoft.com/dotnet/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:36.646Z"
+    },
+    {
+      "id": "80-level",
+      "name": "80 Level",
+      "kind": "news",
+      "homepage": "https://80.lv/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:39.969Z"
+    },
+    {
+      "id": "9to5google",
+      "name": "9to5Google",
+      "kind": "news",
+      "homepage": "https://9to5google.com/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:37.164Z"
+    },
+    {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "kind": "news",
+      "homepage": "https://9to5mac.com/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:37.411Z"
+    },
+    {
+      "id": "adafruit",
+      "name": "Adafruit Blog",
+      "kind": "community",
+      "homepage": "https://blog.adafruit.com/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:39.108Z"
+    },
+    {
+      "id": "sebastian-raschka",
+      "name": "Ahead of AI (Sebastian Raschka)",
+      "kind": "community",
+      "homepage": "https://magazine.sebastianraschka.com/",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:41.555Z"
+    },
+    {
+      "id": "gpuopen",
+      "name": "AMD GPUOpen",
+      "kind": "official",
+      "homepage": "https://gpuopen.com/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:40.227Z"
+    },
+    {
+      "id": "analytics-vidhya",
+      "name": "Analytics Vidhya",
+      "kind": "community",
+      "homepage": "https://www.analyticsvidhya.com/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:38.628Z"
+    },
+    {
+      "id": "android-authority",
+      "name": "Android Authority",
+      "kind": "news",
+      "homepage": "https://www.androidauthority.com/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.003Z"
+    },
+    {
+      "id": "android-developers",
+      "name": "Android Developers",
+      "kind": "official",
+      "homepage": "https://android-developers.googleblog.com/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:36.969Z"
+    },
+    {
+      "id": "android-weekly",
+      "name": "Android Weekly",
+      "kind": "community",
+      "homepage": "https://androidweekly.net/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:37.518Z"
+    },
+    {
+      "id": "apple-developer",
+      "name": "Apple Developer",
+      "kind": "official",
+      "homepage": "https://developer.apple.com/news/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:37.120Z"
+    },
+    {
+      "id": "apple-ml",
+      "name": "Apple Machine Learning",
+      "kind": "official",
+      "homepage": "https://machinelearning.apple.com/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:35.913Z"
+    },
+    {
+      "id": "arduino",
+      "name": "Arduino Blog",
+      "kind": "official",
+      "homepage": "https://blog.arduino.cc/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:38.907Z"
+    },
+    {
+      "id": "ars-technica",
+      "name": "Ars Technica",
+      "kind": "news",
+      "homepage": "https://arstechnica.com/",
+      "ok": true,
+      "count": 6,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:40.488Z"
+    },
+    {
+      "id": "aws-big-data",
+      "name": "AWS Big Data Blog",
+      "kind": "official",
+      "homepage": "https://aws.amazon.com/blogs/big-data/",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:38.322Z"
+    },
+    {
+      "id": "aws-containers",
+      "name": "AWS Containers Blog",
+      "kind": "official",
+      "homepage": "https://aws.amazon.com/blogs/containers/",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:37.845Z"
+    },
+    {
+      "id": "aws-devops",
+      "name": "AWS DevOps Blog",
+      "kind": "official",
+      "homepage": "https://aws.amazon.com/blogs/devops/",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:37.808Z"
+    },
+    {
+      "id": "aws-ml",
+      "name": "AWS Machine Learning",
+      "kind": "official",
+      "homepage": "https://aws.amazon.com/blogs/machine-learning/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:35.914Z"
+    },
+    {
+      "id": "aws-news",
+      "name": "AWS News Blog",
+      "kind": "official",
+      "homepage": "https://aws.amazon.com/blogs/aws/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:37.631Z"
+    },
+    {
+      "id": "benn",
+      "name": "benn.substack",
+      "kind": "community",
+      "homepage": "https://benn.substack.com/",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 403 (https://benn.substack.com/feed)",
+      "checkedAt": "2026-12-05T14:29:42.739Z"
+    },
+    {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "kind": "news",
+      "homepage": "https://www.bleepingcomputer.com/",
+      "ok": true,
+      "count": 6,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:40.567Z"
+    },
+    {
+      "id": "breaking-defense",
+      "name": "Breaking Defense",
+      "kind": "news",
+      "homepage": "https://breakingdefense.com/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.205Z"
+    },
+    {
+      "id": "status-pages",
+      "name": "Bulut durum sayfaları",
+      "kind": "data",
+      "homepage": "https://www.githubstatus.com",
+      "ok": true,
+      "count": 13,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:34.066Z"
+    },
+    {
+      "id": "bytebytego",
+      "name": "ByteByteGo",
+      "kind": "community",
+      "homepage": "https://blog.bytebytego.com/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:36.860Z"
+    },
+    {
+      "id": "c4isrnet",
+      "name": "C4ISRNET",
+      "kind": "news",
+      "homepage": "https://www.c4isrnet.com/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.266Z"
+    },
+    {
+      "id": "chrome-developers",
+      "name": "Chrome for Developers",
+      "kind": "official",
+      "homepage": "https://developer.chrome.com/blog",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:36.447Z"
+    },
+    {
+      "id": "cisa-advisories",
+      "name": "CISA Güvenlik Bildirimleri",
+      "kind": "official",
+      "homepage": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:40.875Z"
+    },
+    {
+      "id": "cisa-kev",
+      "name": "CISA KEV",
+      "kind": "data",
+      "homepage": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "ok": true,
+      "count": 120,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:48.253Z"
+    },
+    {
+      "id": "cisco-talos",
+      "name": "Cisco Talos",
+      "kind": "official",
+      "homepage": "https://blog.talosintelligence.com/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:40.964Z"
+    },
+    {
+      "id": "clickhouse",
+      "name": "ClickHouse Blog",
+      "kind": "official",
+      "homepage": "https://clickhouse.com/blog",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:38.364Z"
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare Blog",
+      "kind": "official",
+      "homepage": "https://blog.cloudflare.com/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:37.710Z"
+    },
+    {
+      "id": "cncf",
+      "name": "CNCF Blog",
+      "kind": "official",
+      "homepage": "https://www.cncf.io/blog/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:37.914Z"
+    },
+    {
+      "id": "confluent",
+      "name": "Confluent Blog",
+      "kind": "official",
+      "homepage": "https://www.confluent.io/blog/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:38.450Z"
+    },
+    {
+      "id": "css-tricks",
+      "name": "CSS-Tricks",
+      "kind": "community",
+      "homepage": "https://css-tricks.com/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:36.924Z"
+    },
+    {
+      "id": "dark-reading",
+      "name": "Dark Reading",
+      "kind": "news",
+      "homepage": "https://www.darkreading.com/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:40.812Z"
+    },
+    {
+      "id": "data-engineering-weekly",
+      "name": "Data Engineering Weekly",
+      "kind": "community",
+      "homepage": "https://www.dataengineeringweekly.com/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:38.726Z"
+    },
+    {
+      "id": "databricks",
+      "name": "Databricks Blog",
+      "kind": "official",
+      "homepage": "https://www.databricks.com/blog",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:38.273Z"
+    },
+    {
+      "id": "datacenter-dynamics",
+      "name": "DatacenterDynamics",
+      "kind": "news",
+      "homepage": "https://www.datacenterdynamics.com/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.580Z"
+    },
+    {
+      "id": "dbt-labs",
+      "name": "dbt Labs Blog",
+      "kind": "official",
+      "homepage": "https://www.getdbt.com/blog",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:38.491Z"
+    },
+    {
+      "id": "defense-one-tech",
+      "name": "Defense One: Teknoloji",
+      "kind": "news",
+      "homepage": "https://www.defenseone.com/technology/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.246Z"
+    },
+    {
+      "id": "devto-ai",
+      "name": "DEV Community: AI",
+      "kind": "community",
+      "homepage": "https://dev.to/t/ai",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:41.562Z"
+    },
+    {
+      "id": "devto-android",
+      "name": "DEV Community: Android",
+      "kind": "community",
+      "homepage": "https://dev.to/t/android",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.045Z"
+    },
+    {
+      "id": "devto-devops",
+      "name": "DEV Community: DevOps",
+      "kind": "community",
+      "homepage": "https://dev.to/t/devops",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.674Z"
+    },
+    {
+      "id": "devto-flutter",
+      "name": "DEV Community: Flutter",
+      "kind": "community",
+      "homepage": "https://dev.to/t/flutter",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.138Z"
+    },
+    {
+      "id": "devto-embedded",
+      "name": "DEV Community: Gömülü",
+      "kind": "community",
+      "homepage": "https://dev.to/t/embedded",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.528Z"
+    },
+    {
+      "id": "devto-security",
+      "name": "DEV Community: Güvenlik",
+      "kind": "community",
+      "homepage": "https://dev.to/t/security",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:41.840Z"
+    },
+    {
+      "id": "devto-iot",
+      "name": "DEV Community: IoT",
+      "kind": "community",
+      "homepage": "https://dev.to/t/iot",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.413Z"
+    },
+    {
+      "id": "devto-ios",
+      "name": "DEV Community: iOS",
+      "kind": "community",
+      "homepage": "https://dev.to/t/ios",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.066Z"
+    },
+    {
+      "id": "devto-kubernetes",
+      "name": "DEV Community: Kubernetes",
+      "kind": "community",
+      "homepage": "https://dev.to/t/kubernetes",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.698Z"
+    },
+    {
+      "id": "devto-gamedev",
+      "name": "DEV Community: Oyun Geliştirme",
+      "kind": "community",
+      "homepage": "https://dev.to/t/gamedev",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:43.014Z"
+    },
+    {
+      "id": "devto-datascience",
+      "name": "DEV Community: Veri Bilimi",
+      "kind": "community",
+      "homepage": "https://dev.to/t/datascience",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.781Z"
+    },
+    {
+      "id": "devto-webdev",
+      "name": "DEV Community: Web",
+      "kind": "community",
+      "homepage": "https://dev.to/t/webdev",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:41.970Z"
+    },
+    {
+      "id": "docker",
+      "name": "Docker Blog",
+      "kind": "official",
+      "homepage": "https://www.docker.com/blog/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:37.941Z"
+    },
+    {
+      "id": "donanimhaber",
+      "name": "DonanımHaber",
+      "kind": "news",
+      "homepage": "https://www.donanimhaber.com/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:43.114Z"
+    },
+    {
+      "id": "duckdb",
+      "name": "DuckDB",
+      "kind": "official",
+      "homepage": "https://duckdb.org/news/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:38.282Z"
+    },
+    {
+      "id": "ee-times",
+      "name": "EE Times",
+      "kind": "news",
+      "homepage": "https://www.eetimes.com/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:39.456Z"
+    },
+    {
+      "id": "eenews-europe",
+      "name": "eeNews Europe",
+      "kind": "news",
+      "homepage": "https://www.eenewseurope.com/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:39.481Z"
+    },
+    {
+      "id": "electronics-weekly",
+      "name": "Electronics Weekly",
+      "kind": "news",
+      "homepage": "https://www.electronicsweekly.com/",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 403 (https://www.electronicsweekly.com/feed/)",
+      "checkedAt": "2026-12-05T14:29:39.338Z"
+    },
+    {
+      "id": "embedded-com",
+      "name": "Embedded.com",
+      "kind": "news",
+      "homepage": "https://www.embedded.com/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:38.928Z"
+    },
+    {
+      "id": "meta-engineering",
+      "name": "Engineering at Meta",
+      "kind": "official",
+      "homepage": "https://engineering.fb.com/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:36.131Z"
+    },
+    {
+      "id": "welivesecurity",
+      "name": "ESET WeLiveSecurity",
+      "kind": "official",
+      "homepage": "https://www.welivesecurity.com/",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:41.163Z"
+    },
+    {
+      "id": "espressif",
+      "name": "Espressif Developer Blog",
+      "kind": "official",
+      "homepage": "https://developer.espressif.com/blog/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:39.121Z"
+    },
+    {
+      "id": "expo",
+      "name": "Expo Changelog",
+      "kind": "official",
+      "homepage": "https://expo.dev/changelog",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:37.280Z"
+    },
+    {
+      "id": "firebase",
+      "name": "Firebase Blog",
+      "kind": "official",
+      "homepage": "https://firebase.blog/",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:37.399Z"
+    },
+    {
+      "id": "flutter",
+      "name": "Flutter Blog",
+      "kind": "official",
+      "homepage": "https://blog.flutter.dev/",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:37.010Z"
+    },
+    {
+      "id": "fly-io",
+      "name": "Fly.io Blog",
+      "kind": "official",
+      "homepage": "https://fly.io/blog/",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.597Z"
+    },
+    {
+      "id": "game-developer",
+      "name": "Game Developer",
+      "kind": "news",
+      "homepage": "https://www.gamedeveloper.com/",
+      "ok": true,
+      "count": 4,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:39.737Z"
+    },
+    {
+      "id": "gamefromscratch",
+      "name": "GameFromScratch",
+      "kind": "community",
+      "homepage": "https://gamefromscratch.com/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:40.175Z"
+    },
+    {
+      "id": "gamesindustry",
+      "name": "GamesIndustry.biz",
+      "kind": "news",
+      "homepage": "https://www.gamesindustry.biz/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:40.064Z"
+    },
+    {
+      "id": "gamespot",
+      "name": "GameSpot",
+      "kind": "news",
+      "homepage": "https://www.gamespot.com/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.888Z"
+    },
+    {
+      "id": "gamesradar",
+      "name": "GamesRadar+",
+      "kind": "news",
+      "homepage": "https://www.gamesradar.com/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.868Z"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub (yükselen projeler)",
+      "kind": "data",
+      "homepage": "https://github.com/",
+      "ok": true,
+      "count": 30,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:48.252Z"
+    },
+    {
+      "id": "github-blog",
+      "name": "GitHub Blog",
+      "kind": "official",
+      "homepage": "https://github.blog/",
+      "ok": true,
+      "count": 5,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:35.914Z"
+    },
+    {
+      "id": "github-changelog",
+      "name": "GitHub Changelog",
+      "kind": "official",
+      "homepage": "https://github.blog/changelog/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:37.993Z"
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab Blog",
+      "kind": "official",
+      "homepage": "https://about.gitlab.com/blog/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:38.019Z"
+    },
+    {
+      "id": "godot",
+      "name": "Godot Engine",
+      "kind": "official",
+      "homepage": "https://godotengine.org/blog/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:39.762Z"
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "kind": "official",
+      "homepage": "https://blog.google/technology/ai/",
+      "ok": true,
+      "count": 5,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:35.908Z"
+    },
+    {
+      "id": "google-cloud",
+      "name": "Google Cloud Blog",
+      "kind": "official",
+      "homepage": "https://cloud.google.com/blog",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:37.644Z"
+    },
+    {
+      "id": "gcp-containers",
+      "name": "Google Cloud: Kubernetes",
+      "kind": "official",
+      "homepage": "https://cloud.google.com/blog/products/containers-kubernetes",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:37.901Z"
+    },
+    {
+      "id": "gcp-data-analytics",
+      "name": "Google Cloud: Veri Analitiği",
+      "kind": "official",
+      "homepage": "https://cloud.google.com/blog/products/data-analytics",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:38.530Z"
+    },
+    {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "kind": "official",
+      "homepage": "https://deepmind.google/discover/blog/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:35.909Z"
+    },
+    {
+      "id": "project-zero",
+      "name": "Google Project Zero",
+      "kind": "official",
+      "homepage": "https://googleprojectzero.blogspot.com/",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:40.907Z"
+    },
+    {
+      "id": "google-research",
+      "name": "Google Research",
+      "kind": "official",
+      "homepage": "https://research.google/blog/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:35.910Z"
+    },
+    {
+      "id": "google-security",
+      "name": "Google Security Blog",
+      "kind": "official",
+      "homepage": "https://security.googleblog.com/",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:40.887Z"
+    },
+    {
+      "id": "grafana",
+      "name": "Grafana Labs Blog",
+      "kind": "official",
+      "homepage": "https://grafana.com/blog/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:38.111Z"
+    },
+    {
+      "id": "gsmarena",
+      "name": "GSMArena",
+      "kind": "news",
+      "homepage": "https://www.gsmarena.com/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.038Z"
+    },
+    {
+      "id": "hackaday",
+      "name": "Hackaday",
+      "kind": "community",
+      "homepage": "https://hackaday.com/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:38.819Z"
+    },
+    {
+      "id": "hacker-news",
+      "name": "Hacker News",
+      "kind": "community",
+      "homepage": "https://news.ycombinator.com/",
+      "ok": true,
+      "count": 15,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:47.955Z"
+    },
+    {
+      "id": "hacking-with-swift",
+      "name": "Hacking with Swift",
+      "kind": "community",
+      "homepage": "https://www.hackingwithswift.com/",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:37.482Z"
+    },
+    {
+      "id": "hackster",
+      "name": "Hackster.io",
+      "kind": "community",
+      "homepage": "https://www.hackster.io/news",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:38.940Z"
+    },
+    {
+      "id": "hashicorp",
+      "name": "HashiCorp Blog",
+      "kind": "official",
+      "homepage": "https://www.hashicorp.com/blog",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:37.984Z"
+    },
+    {
+      "id": "help-net-security",
+      "name": "Help Net Security",
+      "kind": "news",
+      "homepage": "https://www.helpnetsecurity.com/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:40.864Z"
+    },
+    {
+      "id": "hf-models",
+      "name": "Hugging Face (trend modeller)",
+      "kind": "data",
+      "homepage": "https://huggingface.co/models",
+      "ok": true,
+      "count": 40,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:48.250Z"
+    },
+    {
+      "id": "hf-datasets",
+      "name": "Hugging Face (trend veri setleri)",
+      "kind": "data",
+      "homepage": "https://huggingface.co/datasets",
+      "ok": true,
+      "count": 30,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:34.066Z"
+    },
+    {
+      "id": "huggingface-blog",
+      "name": "Hugging Face Blog",
+      "kind": "official",
+      "homepage": "https://huggingface.co/blog",
+      "ok": true,
+      "count": 5,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:35.912Z"
+    },
+    {
+      "id": "hf-papers",
+      "name": "Hugging Face Daily Papers",
+      "kind": "data",
+      "homepage": "https://huggingface.co/papers",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:48.251Z"
+    },
+    {
+      "id": "ieee-spectrum-robotics",
+      "name": "IEEE Spectrum: Robotik",
+      "kind": "news",
+      "homepage": "https://spectrum.ieee.org/topic/robotics/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.403Z"
+    },
+    {
+      "id": "industrial-cyber",
+      "name": "Industrial Cyber",
+      "kind": "news",
+      "homepage": "https://industrialcyber.co/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:41.712Z"
+    },
+    {
+      "id": "infoq",
+      "name": "InfoQ",
+      "kind": "news",
+      "homepage": "https://www.infoq.com/",
+      "ok": true,
+      "count": 4,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:36.275Z"
+    },
+    {
+      "id": "inside-java",
+      "name": "Inside Java",
+      "kind": "official",
+      "homepage": "https://inside.java/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:36.701Z"
+    },
+    {
+      "id": "memfault-interrupt",
+      "name": "Interrupt (Memfault)",
+      "kind": "community",
+      "homepage": "https://interrupt.memfault.com/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:39.209Z"
+    },
+    {
+      "id": "ios-dev-weekly",
+      "name": "iOS Dev Weekly",
+      "kind": "community",
+      "homepage": "https://iosdevweekly.com/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:37.510Z"
+    },
+    {
+      "id": "jetbrains",
+      "name": "JetBrains Blog",
+      "kind": "official",
+      "homepage": "https://blog.jetbrains.com/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:36.204Z"
+    },
+    {
+      "id": "kdnuggets",
+      "name": "KDnuggets",
+      "kind": "news",
+      "homepage": "https://www.kdnuggets.com/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:38.266Z"
+    },
+    {
+      "id": "kotlin",
+      "name": "Kotlin Blog",
+      "kind": "official",
+      "homepage": "https://blog.jetbrains.com/kotlin/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:37.257Z"
+    },
+    {
+      "id": "krebs",
+      "name": "Krebs on Security",
+      "kind": "news",
+      "homepage": "https://krebsonsecurity.com/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:40.641Z"
+    },
+    {
+      "id": "kubernetes",
+      "name": "Kubernetes Blog",
+      "kind": "official",
+      "homepage": "https://kubernetes.io/blog/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:37.706Z"
+    },
+    {
+      "id": "last-week-in-aws",
+      "name": "Last Week in AWS",
+      "kind": "community",
+      "homepage": "https://www.lastweekinaws.com/",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.648Z"
+    },
+    {
+      "id": "lilian-weng",
+      "name": "Lil'Log (Lilian Weng)",
+      "kind": "community",
+      "homepage": "https://lilianweng.github.io/",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:41.464Z"
+    },
+    {
+      "id": "lwn",
+      "name": "LWN.net",
+      "kind": "news",
+      "homepage": "https://lwn.net/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:36.956Z"
+    },
+    {
+      "id": "ml-mastery",
+      "name": "Machine Learning Mastery",
+      "kind": "community",
+      "homepage": "https://machinelearningmastery.com/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:38.703Z"
+    },
+    {
+      "id": "martin-fowler",
+      "name": "Martin Fowler",
+      "kind": "community",
+      "homepage": "https://martinfowler.com/",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:36.843Z"
+    },
+    {
+      "id": "medium-devops",
+      "name": "Medium: DevOps",
+      "kind": "community",
+      "homepage": "https://medium.com/tag/devops",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.713Z"
+    },
+    {
+      "id": "medium-embedded",
+      "name": "Medium: Gömülü Sistemler",
+      "kind": "community",
+      "homepage": "https://medium.com/tag/embedded-systems",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.567Z"
+    },
+    {
+      "id": "medium-mobile",
+      "name": "Medium: Mobil Geliştirme",
+      "kind": "community",
+      "homepage": "https://medium.com/tag/mobile-app-development",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.157Z"
+    },
+    {
+      "id": "medium-gamedev",
+      "name": "Medium: Oyun Geliştirme",
+      "kind": "community",
+      "homepage": "https://medium.com/tag/game-development",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:43.037Z"
+    },
+    {
+      "id": "medium-programming",
+      "name": "Medium: Programlama",
+      "kind": "community",
+      "homepage": "https://medium.com/tag/programming",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:41.975Z"
+    },
+    {
+      "id": "medium-security",
+      "name": "Medium: Siber Güvenlik",
+      "kind": "community",
+      "homepage": "https://medium.com/tag/cybersecurity",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:41.880Z"
+    },
+    {
+      "id": "medium-data-science",
+      "name": "Medium: Veri Bilimi",
+      "kind": "community",
+      "homepage": "https://medium.com/tag/data-science",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.841Z"
+    },
+    {
+      "id": "medium-ai",
+      "name": "Medium: Yapay Zekâ",
+      "kind": "community",
+      "homepage": "https://medium.com/tag/artificial-intelligence",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:41.621Z"
+    },
+    {
+      "id": "mit-tech-review",
+      "name": "MIT Technology Review",
+      "kind": "news",
+      "homepage": "https://www.technologyreview.com/",
+      "ok": true,
+      "count": 4,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:40.533Z"
+    },
+    {
+      "id": "azure-blog",
+      "name": "Microsoft Azure Blog",
+      "kind": "official",
+      "homepage": "https://azure.microsoft.com/en-us/blog/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:37.732Z"
+    },
+    {
+      "id": "microsoft-fabric",
+      "name": "Microsoft Fabric Blog",
+      "kind": "official",
+      "homepage": "https://blog.fabric.microsoft.com/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:38.533Z"
+    },
+    {
+      "id": "microsoft-research",
+      "name": "Microsoft Research",
+      "kind": "official",
+      "homepage": "https://www.microsoft.com/en-us/research/blog/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:35.911Z"
+    },
+    {
+      "id": "microsoft-security",
+      "name": "Microsoft Security Blog",
+      "kind": "official",
+      "homepage": "https://www.microsoft.com/en-us/security/blog/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:40.880Z"
+    },
+    {
+      "id": "mobilegamer",
+      "name": "MobileGamer.biz",
+      "kind": "news",
+      "homepage": "https://mobilegamer.biz/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:40.250Z"
+    },
+    {
+      "id": "motherduck",
+      "name": "MotherDuck Blog",
+      "kind": "official",
+      "homepage": "https://motherduck.com/blog/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:38.574Z"
+    },
+    {
+      "id": "mozilla-hacks",
+      "name": "Mozilla Hacks",
+      "kind": "official",
+      "homepage": "https://hacks.mozilla.org/",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:36.391Z"
+    },
+    {
+      "id": "netflix-tech",
+      "name": "Netflix TechBlog",
+      "kind": "official",
+      "homepage": "https://netflixtechblog.com/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:38.782Z"
+    },
+    {
+      "id": "new-scientist",
+      "name": "New Scientist",
+      "kind": "news",
+      "homepage": "https://www.newscientist.com/subject/technology/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:40.290Z"
+    },
+    {
+      "id": "nextjs",
+      "name": "Next.js Blog",
+      "kind": "official",
+      "homepage": "https://nextjs.org/blog",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:36.784Z"
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js Blog",
+      "kind": "official",
+      "homepage": "https://nodejs.org/en/blog",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:36.507Z"
+    },
+    {
+      "id": "nvd",
+      "name": "NVD (CVE)",
+      "kind": "data",
+      "homepage": "https://nvd.nist.gov",
+      "ok": true,
+      "count": 150,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:34.066Z"
+    },
+    {
+      "id": "nvidia-developer",
+      "name": "NVIDIA Developer",
+      "kind": "official",
+      "homepage": "https://developer.nvidia.com/blog/",
+      "ok": true,
+      "count": 4,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:35.912Z"
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "kind": "official",
+      "homepage": "https://openai.com/news",
+      "ok": true,
+      "count": 5,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:35.907Z"
+    },
+    {
+      "id": "opentelemetry",
+      "name": "OpenTelemetry Blog",
+      "kind": "official",
+      "homepage": "https://opentelemetry.io/blog/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:38.128Z"
+    },
+    {
+      "id": "pc-gamer",
+      "name": "PC Gamer",
+      "kind": "news",
+      "homepage": "https://www.pcgamer.com/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.843Z"
+    },
+    {
+      "id": "phoronix",
+      "name": "Phoronix",
+      "kind": "news",
+      "homepage": "https://www.phoronix.com/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:41.903Z"
+    },
+    {
+      "id": "pocketgamer-biz",
+      "name": "PocketGamer.biz",
+      "kind": "news",
+      "homepage": "https://www.pocketgamer.biz/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:40.262Z"
+    },
+    {
+      "id": "portswigger-research",
+      "name": "PortSwigger Research",
+      "kind": "official",
+      "homepage": "https://portswigger.net/research",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:41.237Z"
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL News",
+      "kind": "official",
+      "homepage": "https://www.postgresql.org/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:36.833Z"
+    },
+    {
+      "id": "proandroiddev",
+      "name": "ProAndroidDev",
+      "kind": "community",
+      "homepage": "https://proandroiddev.com/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:37.593Z"
+    },
+    {
+      "id": "python-insider",
+      "name": "Python Insider",
+      "kind": "official",
+      "homepage": "https://blog.python.org/",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:36.527Z"
+    },
+    {
+      "id": "raspberry-pi",
+      "name": "Raspberry Pi",
+      "kind": "official",
+      "homepage": "https://www.raspberrypi.com/news/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:38.885Z"
+    },
+    {
+      "id": "react",
+      "name": "React Blog",
+      "kind": "official",
+      "homepage": "https://react.dev/blog",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:36.777Z"
+    },
+    {
+      "id": "react-native",
+      "name": "React Native Blog",
+      "kind": "official",
+      "homepage": "https://reactnative.dev/blog",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:37.269Z"
+    },
+    {
+      "id": "redhat",
+      "name": "Red Hat Blog",
+      "kind": "official",
+      "homepage": "https://www.redhat.com/en/blog",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:38.191Z"
+    },
+    {
+      "id": "rust-blog",
+      "name": "Rust Blog",
+      "kind": "official",
+      "homepage": "https://blog.rust-lang.org/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:36.580Z"
+    },
+    {
+      "id": "sans-isc",
+      "name": "SANS Internet Storm Center",
+      "kind": "community",
+      "homepage": "https://isc.sans.edu/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:41.173Z"
+    },
+    {
+      "id": "savunmasanayist",
+      "name": "SavunmaSanayiST",
+      "kind": "news",
+      "homepage": "https://www.savunmasanayist.com/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.344Z"
+    },
+    {
+      "id": "schneier",
+      "name": "Schneier on Security",
+      "kind": "community",
+      "homepage": "https://www.schneier.com/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:41.794Z"
+    },
+    {
+      "id": "securelist",
+      "name": "Securelist (Kaspersky)",
+      "kind": "official",
+      "homepage": "https://securelist.com/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:41.134Z"
+    },
+    {
+      "id": "securityaffairs",
+      "name": "Security Affairs",
+      "kind": "news",
+      "homepage": "https://securityaffairs.com/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:41.646Z"
+    },
+    {
+      "id": "securityweek",
+      "name": "SecurityWeek",
+      "kind": "news",
+      "homepage": "https://www.securityweek.com/",
+      "ok": true,
+      "count": 4,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:40.646Z"
+    },
+    {
+      "id": "semiengineering",
+      "name": "Semiconductor Engineering",
+      "kind": "news",
+      "homepage": "https://semiengineering.com/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:39.498Z"
+    },
+    {
+      "id": "servethehome",
+      "name": "ServeTheHome",
+      "kind": "news",
+      "homepage": "https://www.servethehome.com/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:39.654Z"
+    },
+    {
+      "id": "shiftdelete",
+      "name": "ShiftDelete.Net",
+      "kind": "news",
+      "homepage": "https://shiftdelete.net/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:43.119Z"
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "kind": "community",
+      "homepage": "https://simonwillison.net/",
+      "ok": true,
+      "count": 4,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:43.128Z"
+    },
+    {
+      "id": "smashing",
+      "name": "Smashing Magazine",
+      "kind": "news",
+      "homepage": "https://www.smashingmagazine.com/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:36.877Z"
+    },
+    {
+      "id": "snowflake",
+      "name": "Snowflake Blog",
+      "kind": "official",
+      "homepage": "https://www.snowflake.com/en/blog/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:38.405Z"
+    },
+    {
+      "id": "socket",
+      "name": "Socket (tedarik zinciri)",
+      "kind": "official",
+      "homepage": "https://socket.dev/blog",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:41.250Z"
+    },
+    {
+      "id": "releases",
+      "name": "Son sürümler (GitHub, endoflife.date)",
+      "kind": "data",
+      "homepage": "https://endoflife.date",
+      "ok": true,
+      "count": 122,
+      "error": "1 proje okunamadı",
+      "checkedAt": "2026-12-05T14:29:34.066Z"
+    },
+    {
+      "id": "sre-weekly",
+      "name": "SRE Weekly",
+      "kind": "community",
+      "homepage": "https://sreweekly.com/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:38.253Z"
+    },
+    {
+      "id": "stackoverflow-blog",
+      "name": "Stack Overflow Blog",
+      "kind": "official",
+      "homepage": "https://stackoverflow.blog/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:36.200Z"
+    },
+    {
+      "id": "steam",
+      "name": "Steam (popüler oyunlar)",
+      "kind": "data",
+      "homepage": "https://store.steampowered.com",
+      "ok": true,
+      "count": 18,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:34.066Z"
+    },
+    {
+      "id": "swift",
+      "name": "Swift.org",
+      "kind": "official",
+      "homepage": "https://www.swift.org/blog/",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:37.210Z"
+    },
+    {
+      "id": "swiftlee",
+      "name": "SwiftLee",
+      "kind": "community",
+      "homepage": "https://www.avanderlee.com/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:37.442Z"
+    },
+    {
+      "id": "techcrunch",
+      "name": "TechCrunch",
+      "kind": "news",
+      "homepage": "https://techcrunch.com/",
+      "ok": true,
+      "count": 6,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:40.425Z"
+    },
+    {
+      "id": "techpowerup",
+      "name": "TechPowerUp",
+      "kind": "news",
+      "homepage": "https://www.techpowerup.com/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.188Z"
+    },
+    {
+      "id": "the-decoder",
+      "name": "The Decoder",
+      "kind": "news",
+      "homepage": "https://the-decoder.com/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:41.348Z"
+    },
+    {
+      "id": "go-blog",
+      "name": "The Go Blog",
+      "kind": "official",
+      "homepage": "https://go.dev/blog/",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:36.540Z"
+    },
+    {
+      "id": "the-hacker-news",
+      "name": "The Hacker News",
+      "kind": "news",
+      "homepage": "https://thehackernews.com/",
+      "ok": true,
+      "count": 5,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:40.575Z"
+    },
+    {
+      "id": "the-new-stack",
+      "name": "The New Stack",
+      "kind": "news",
+      "homepage": "https://thenewstack.io/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:38.204Z"
+    },
+    {
+      "id": "pragmatic-engineer",
+      "name": "The Pragmatic Engineer",
+      "kind": "news",
+      "homepage": "https://newsletter.pragmaticengineer.com/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:36.848Z"
+    },
+    {
+      "id": "the-record",
+      "name": "The Record",
+      "kind": "news",
+      "homepage": "https://therecord.media/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:40.823Z"
+    },
+    {
+      "id": "the-register",
+      "name": "The Register",
+      "kind": "news",
+      "homepage": "https://www.theregister.com/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:40.558Z"
+    },
+    {
+      "id": "robot-report",
+      "name": "The Robot Report",
+      "kind": "news",
+      "homepage": "https://www.therobotreport.com/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.396Z"
+    },
+    {
+      "id": "the-verge",
+      "name": "The Verge",
+      "kind": "news",
+      "homepage": "https://www.theverge.com/",
+      "ok": true,
+      "count": 6,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:40.314Z"
+    },
+    {
+      "id": "toms-hardware",
+      "name": "Tom's Hardware",
+      "kind": "news",
+      "homepage": "https://www.tomshardware.com/",
+      "ok": true,
+      "count": 5,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:40.548Z"
+    },
+    {
+      "id": "tomshardware",
+      "name": "Tom's Hardware",
+      "kind": "news",
+      "homepage": "https://www.tomshardware.com/",
+      "ok": true,
+      "count": 4,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.176Z"
+    },
+    {
+      "id": "towards-data-science",
+      "name": "Towards Data Science",
+      "kind": "community",
+      "homepage": "https://towardsdatascience.com/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:38.401Z"
+    },
+    {
+      "id": "trail-of-bits",
+      "name": "Trail of Bits",
+      "kind": "official",
+      "homepage": "https://blog.trailofbits.com/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:41.215Z"
+    },
+    {
+      "id": "troy-hunt",
+      "name": "Troy Hunt",
+      "kind": "community",
+      "homepage": "https://www.troyhunt.com/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:41.812Z"
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript Blog",
+      "kind": "official",
+      "homepage": "https://devblogs.microsoft.com/typescript/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:36.592Z"
+    },
+    {
+      "id": "unit42",
+      "name": "Unit 42 (Palo Alto Networks)",
+      "kind": "official",
+      "homepage": "https://unit42.paloaltonetworks.com/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:41.045Z"
+    },
+    {
+      "id": "unity",
+      "name": "Unity Blog",
+      "kind": "official",
+      "homepage": "https://unity.com/blog",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:39.821Z"
+    },
+    {
+      "id": "unreal-engine",
+      "name": "Unreal Engine",
+      "kind": "official",
+      "homepage": "https://www.unrealengine.com/en-US/feed",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:39.895Z"
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "kind": "official",
+      "homepage": "https://vercel.com/blog",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:36.786Z"
+    },
+    {
+      "id": "vgc",
+      "name": "Video Games Chronicle",
+      "kind": "news",
+      "homepage": "https://www.videogameschronicle.com/",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:42.977Z"
+    },
+    {
+      "id": "web-dev",
+      "name": "web.dev",
+      "kind": "official",
+      "homepage": "https://web.dev/blog",
+      "ok": true,
+      "count": 0,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:36.496Z"
+    },
+    {
+      "id": "webtekno",
+      "name": "Webtekno",
+      "kind": "news",
+      "homepage": "https://www.webtekno.com/",
+      "ok": true,
+      "count": 3,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:43.103Z"
+    },
+    {
+      "id": "wiz",
+      "name": "Wiz Blog",
+      "kind": "official",
+      "homepage": "https://www.wiz.io/blog",
+      "ok": true,
+      "count": 2,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:41.292Z"
+    },
+    {
+      "id": "zephyr",
+      "name": "Zephyr Project",
+      "kind": "official",
+      "homepage": "https://www.zephyrproject.org/blog/",
+      "ok": true,
+      "count": 1,
+      "error": null,
+      "checkedAt": "2026-12-05T14:29:39.174Z"
+    }
+  ]
+}
